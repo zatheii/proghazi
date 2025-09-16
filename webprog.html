@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="hu">
+
+<head>
+  <meta charset="UTF-8">
+  <style>
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      table-layout: fixed;
+      font-family: Arial, sans-serif;
+    }
+    th, td {
+      border: 1px solid #ddd;
+      padding: 10px;
+      text-align: center;
+      color: #fff; /* minden szöveg fehér, hogy kiemelkedjen a piros-kék háttéren */
+    }
+    thead th {
+      background: linear-gradient(90deg, #A50044, #004D98);
+      font-weight: bold;
+    }
+    /* Oszlopszínezés */
+    col.sorszam { width: 40px; background: #A50044; } /* piros */
+    col.idopont { width: 240px; background: #A50044; } /* piros */
+    col.ellenfel { background: #A50044; } /* piros */
+    col.eredmeny { background: #004D98; } /* kék */
+    col.hatarvonal { border-right: 3px solid #000; }
+    tbody tr:hover {
+      background-color: #ffe680 !important;
+      color: #000 !important;
+    }
+  </style>
+</head>
+
+<body>
+<table>
+  <colgroup>
+    <col class="sorszam">
+    <col class="idopont">
+    <col class="ellenfel hatarvonal">
+    <col class="eredmeny">
+  </colgroup>
+  <thead>
+    <tr>
+      <th>neti<br>csubaka</th>
+      <th>Dátum</th>
+      <th>Ellenfél</th>
+      <th>Végeredmény</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>BL Finálé - 2006.</td>
+      <td>Arsenal</td>
+      <td>2 - 1</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>BL Finálé - 2009.</td>
+      <td>Manchester United</td>
+      <td>2 - 0</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>BL Finálé - 2011.</td>
+      <td>Manchester United</td>
+      <td>3 - 1</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>BL Finálé - 2015.</td>
+      <td>Juventus</td>
+      <td>3 - 1</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>FIFA Klub Világbajnokság - 2015</td>
+      <td>River Plate</td>
+      <td>3 - 0</td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>Copa del Rey - 2021</td>
+      <td>Athletic Bilbao</td>
+      <td>4 - 0</td>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>Supercopa de España - 2023</td>
+      <td>Real Madrid</td>
+      <td>3 - 1</td>
+    </tr>
+    <tr>
+      <td>8</td>
+      <td>Copa del Rey - 2024</td>
+      <td>Athletic Bilbao</td>
+      <td>4 - 1</td>
+    </tr>
+  </tbody>
+</table>
+
+</body>
+</html>
